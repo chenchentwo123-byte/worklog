@@ -1,0 +1,19 @@
+# 个人数据，不进仓库。日志、笔记、附件、周报都在这些目录里。
+data/*.md
+data/files/
+notes/
+reports/
+
+# 团队版的数据：账号、每人每天的记录、周报。
+team/team-data/
+
+# 运行时产生的
+port.txt
+*.tmp
+
+# 自带的解释器体积大，且是第三方二进制。需要的人自己放进来，见 README。
+python/
+
+# 编辑器在本地打开时的缓存
+.DS_Store
+Thumbs.db
