@@ -4,6 +4,8 @@
 
 没有账号，不联网，数据是普通的 Markdown 文件，放在你自己的磁盘上。整个文件夹拷走就是一次备份，也可以直接丢进 git。
 
+![工作日志界面](screenshot.png)
+
 ## 启动
 
 Windows 双击 [Start.bat](Start.bat)。它会找一个 Python 解释器，按这个顺序：
