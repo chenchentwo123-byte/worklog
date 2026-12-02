@@ -45,3 +45,29 @@ python3 app.py
 ## 第三方
 
 `vendor/` 里的编辑器是 [Toast UI Editor](https://github.com/nhn/tui.editor) 3.2.2，MIT 许可，文件随仓库一起提供，打开时不需要联网。
+
+## English
+
+An offline personal work journal. Write what you did each day, group the same
+topic across days, and export a weekly report on Friday.
+
+No account, no network, no database. Everything is a plain Markdown file on
+your own disk, so copying the folder is a backup and the files diff cleanly in
+git.
+
+```bash
+git clone https://github.com/chenchentwo123-byte/worklog.git
+cd worklog
+python3 app.py
+```
+
+Then open http://127.0.0.1:8765/ . Python 3.9 or newer, standard library only.
+On Windows, double-click `Start.bat`; if you have no Python, unzip the official
+embeddable package into `python/`.
+
+Your notes never leave the machine. `data/`, `notes/` and `reports/` are
+gitignored.
+
+Licensed under the [MIT License](LICENSE). The team edition, for a shared
+journal on a local network, is a separate project:
+[team-server](https://github.com/chenchentwo123-byte/team-server).
